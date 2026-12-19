@@ -404,7 +404,7 @@
     $("statIssues").textContent = data.summary.issues;
 
     $("archiveNote").textContent =
-      `all ${data.summary.issues} Weekly Updates are indexed and live-linked.`;
+      `all ${data.summary.issues} newsletters are indexed and live-linked.`;
 
     $("footerCoverage").textContent =
       `${data.summary.issues} issues indexed`;

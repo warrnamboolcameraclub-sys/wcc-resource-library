@@ -45,8 +45,6 @@ def main() -> int:
 
     report = make_build_report(pages, records, findings)
     output = render_site(ROOT, pages, records, config, report)
-    # Serve the approved reader before switching the Zenfolio redirects.
-    (output / "issue-023.html").write_bytes((ROOT / "content/pages/issue-023.html").read_bytes())
 
     # Machine-readable copy at repository root is intentionally NOT written.
     # _site is disposable generated output and remains ignored by git.
